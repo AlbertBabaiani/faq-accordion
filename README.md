@@ -11,9 +11,9 @@
 
   <br />
 
-  <a href="">
-    <img src="https://img.shields.io/badge/View_Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
-  </a>
+<a href="https://albertbabaiani.github.io/faq-accordion/">
+  <img src="https://img.shields.io/badge/View_Live-2496ED?style=for-the-badge&logo=google-chrome&logoColor=white" alt="View Live" />
+</a>
 
 </div>
 
