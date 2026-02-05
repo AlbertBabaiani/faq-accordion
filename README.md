@@ -13,6 +13,8 @@
 
 <a href="https://albertbabaiani.github.io/faq-accordion/">
   <img src="https://img.shields.io/badge/View_Live-2496ED?style=for-the-badge&logo=google-chrome&logoColor=white" alt="View Live" />
+
+[![Design File](https://img.shields.io/badge/Design_File-Figma-black?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/file/y6X4WrAaas1Hl8ETG45b99/faq-accordion-card?node-id=0%3A1&t=DPYx5wc7i17vxaWx-0)
 </a>
 
 </div>
